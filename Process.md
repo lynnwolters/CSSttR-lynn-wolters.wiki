@@ -1,3 +1,5 @@
+# Week 1
+
 ## Choosing a theme and a matching concept
 
 On the first day of the CSSttR project I chose one of the four themes: control center. I chose this theme because I already had some cool ideas with it and it's a theme that comes with lots of freedom and customization. These are the ideas I came up with that day:
