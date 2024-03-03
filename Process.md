@@ -10,6 +10,27 @@ On the first day of the CSSttR project I chose one of the four themes: control c
 - Making a typographic poster with the HTML input element
 - Building an isometric city
 
+## Brainstorming about ways to trigger events
+
+Before I picked a concept I wanted to get a clear understanding of what kind of elements are available for the user to trigger an event:
+
+- Hover > user can change element when hovering over an element
+- Button > user can set an active state
+- Input radio / input check > user can choose between having one or more active states 
+- Input range > user can change element gradually 
+- Input tekst > user can change text in input fields
+
+What can be changed?
+
+- Color
+- Position
+- Scale
+- Pattern
+- Motion 
+- Text
+- Image
+- Music
+
 ## Test 1: Typographic poster
 
 The first idea I started to prototype in HTML and CSS was the typographic poster idea. I saw this poster on Pinterest: 
