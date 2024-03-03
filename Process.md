@@ -30,4 +30,4 @@ When I noticed that the typographic poster idea didn't work out as expected, I s
 
 <img width="1035" alt="Scherm­afbeelding 2024-03-03 om 17 48 07" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/5af44475-56c6-47e4-b8e4-b57ad47d7b4c">
 
-Unfortunately it's not isometric yet and that's something I have to figure out the next week. I do want to work out this idea tho because I think it can work out very nice if done well. I want to maybe add features like change of seasons, day / night, colors, weird events happening in the city etc... Lots of ideas. :)
+Unfortunately it's not isometric yet and that's something I have to figure out next week. I do want to work out this idea tho because I think it can work out very nice if done well. I want to maybe add features like change of seasons, day / night, colors, weird events happening in the city etc... Lots of ideas. :)
