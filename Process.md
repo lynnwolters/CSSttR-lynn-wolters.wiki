@@ -10,7 +10,7 @@ On the first day of the CSSttR project I chose one of the four themes: control c
 - Making a typographic poster with the HTML input element
 - Building an isometric city
 
-### Typographic poster
+## Typographic poster
 
 The first idea I started to prototype in HTMl and CSS was the typographic poster idea. I saw this poster on Pinterest: 
 
@@ -24,7 +24,7 @@ I wanted to create a dynamic poster where users can fill in their own name or ch
 
 <img width="1076" alt="Scherm­afbeelding 2024-03-02 om 23 04 49" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/ca2dd3a4-58ac-4e13-8fe5-5c2c4d0d0887">
 
-### Isometric city builder
+## Isometric city builder
 
 When I noticed that the typographic poster idea didn't work out as expected, I switched to building an isometric city builder. Here are some tests I did to make a start:
 
