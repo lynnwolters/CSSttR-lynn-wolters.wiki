@@ -12,7 +12,7 @@ On the first day of the CSSttR project I chose one of the four themes: control c
 
 ## Test 1: Typographic poster
 
-The first idea I started to prototype in HTMl and CSS was the typographic poster idea. I saw this poster on Pinterest: 
+The first idea I started to prototype in HTML and CSS was the typographic poster idea. I saw this poster on Pinterest: 
 
 ![848adb8180512234af1d7ac594ca8a10](https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/f146fb8f-3741-4807-a81c-f35072d8dfff)
 
