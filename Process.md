@@ -14,7 +14,7 @@ The first idea I started to prototype in HTMl and CSS was the typographic poster
 
 ![848adb8180512234af1d7ac594ca8a10](https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/f146fb8f-3741-4807-a81c-f35072d8dfff)
 
-I wanted to create a dynamic poster where users can fill in their own name or chosen word and make a screenshot of it so you have a cool graphic. In order to create this cool typographic effect I tried to make the input text 3D but unfortunately I couldn't find a way to achieve this. See the tests I did below:
+I wanted to create a dynamic poster where users can fill in their own name or chosen word and make a screenshot of it so you have a cool graphic. In order to create this cool typographic effect I tried to make the input text in 3D but unfortunately I couldn't find a way to achieve this. See the tests I did below:
 
 <img width="1488" alt="Scherm­afbeelding 2024-03-02 om 22 21 50" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/ef827fc3-4e48-4de0-b1bc-9f977f423d24">
 
