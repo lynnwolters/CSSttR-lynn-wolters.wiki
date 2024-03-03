@@ -1,2 +1,3 @@
-- https://developer.mozilla.org/en-US/docs/Web/CSS/perspective-origin?retiredLocale=nl
-- https://www.youtube.com/watch?v=l5YKdeeeWLw
+- https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input (which event triggering possibilities come with an input field)
+- https://developer.mozilla.org/en-US/docs/Web/CSS/perspective-origin?retiredLocale=nl (changing 3D view)
+- https://www.youtube.com/watch?v=l5YKdeeeWLw (tutorial for making things isometric)
