@@ -59,7 +59,7 @@ Unfortunately it's not isometric yet and that's something I have to figure out n
 
 ## Figuring out working with isometric and 3D
 
-Started week 2 by figuring out how I could make elements isometric and 3D. Found out by several example codepens that I only needed to rotate the scene on the Y-axis bij 45 degrees en the X-axis by -30deg degrees. I also needed to turn off perspective but keep the preserve-3d CSS property to keep the effect:
+Started week 2 by figuring out how I could make elements isometric and 3D. Found out by several example Codepens that I only needed to rotate the scene on the Y-axis bij 45 degrees en the X-axis by -30deg degrees. I also needed to turn off perspective but keep the preserve-3d CSS property to keep the effect:
 
 <img width="1025" alt="Scherm­afbeelding 2024-03-04 om 12 55 27" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/37408b2b-ded4-4d94-a88e-df6455345dba">
 
