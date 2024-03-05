@@ -54,3 +54,28 @@ When I noticed that the typographic poster idea didn't work out as expected, I s
 <img width="1035" alt="Scherm­afbeelding 2024-03-03 om 17 48 07" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/5af44475-56c6-47e4-b8e4-b57ad47d7b4c">
 
 Unfortunately it's not isometric yet and that's something I have to figure out next week. I do want to work out this idea tho because I think it can work out very nice if done well. I want to maybe add features like change of seasons, day / night, colors, weird events happening in the city etc... Lots of ideas. :)
+
+# Week 2
+
+## Figuring out working with isometric and 3D
+
+Started week 2 by figuring out how I could make elements isometric and 3D. Found out by several example codepens that I only needed to rotate the scene on the Y-axis bij 45 degrees en the X-axis by -30deg degrees. I also needed to turn of perspective but keep the preserve-3d CSS property to keep the effect:
+
+<img width="1025" alt="Scherm­afbeelding 2024-03-04 om 12 55 27" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/37408b2b-ded4-4d94-a88e-df6455345dba">
+
+## New idea
+
+I came up with a new idea to make my control panel more interactive. When I was working with making those 'tiles' isometric I thought of the board game 'Rush Hour':
+
+![my-first-rush-hour-thinkfun](https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/812a0558-6188-4ed9-984b-0bfa5b8be897)
+
+I thought it would be fun to implement this into my isometric city. So I made a quick sketch in Figma and started building it:
+
+<img width="472" alt="Scherm­afbeelding 2024-03-05 om 15 25 01" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/cc65972d-f8f7-4e8b-998f-d9652b8053ac">
+
+<img width="1019" alt="Scherm­afbeelding 2024-03-05 om 15 24 30" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/3500cc24-7953-4bd6-94f6-8860c430100e">
+
+
+
+
+
