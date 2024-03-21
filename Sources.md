@@ -2,3 +2,5 @@
 - https://developer.mozilla.org/en-US/docs/Web/CSS/perspective-origin?retiredLocale=nl (changing 3D view)
 - https://www.youtube.com/watch?v=l5YKdeeeWLw (tutorial for making things isometric)
 - https://codepen.io/lynnwolters/pen/MWRYaNp (isometric example Codepen)
+- https://www.youtube.com/watch?v=rrLAg7xNERA (learning about style queries)
+- https://www.youtube.com/watch?v=SVScyx4cJi8 (learning about nesting)
