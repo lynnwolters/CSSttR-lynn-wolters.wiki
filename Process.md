@@ -104,9 +104,7 @@ For the road and future items on the tiles I added 25 divs on the top surface of
 <img width="1188" alt="Scherm­afbeelding 2024-03-16 om 14 41 14" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/f78954e1-eeea-40d5-9f1f-cf6ef6a7dd5f">
 <img width="1184" alt="Scherm­afbeelding 2024-03-16 om 14 41 51" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/3329455a-918c-432b-8a05-62bcd181004b">
 <img width="1005" alt="Scherm­afbeelding 2024-03-16 om 18 54 30" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/d56a9fbf-3b9b-491e-9cb6-38faa43517bb">
-<img width="1016" alt="Scherm­afbeelding 2024-03-16 om 15 09 33" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/a
-<img width="1251" alt="Scherm­afbeelding 2024-03-18 om 13 01 19" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/22e9ed12-f8c5-44b0-b9ce-e1b9411b1fa9">
-ssets/47858242/3ccbeced-db3d-4bbc-bab3-5a0cbf0fb53a">
-
+<img width="1016" alt="Scherm­afbeelding 2024-03-16 om 15 09 33" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/ec4a6100-8f7f-40f5-8074-6bd5f791c007">
+<img width="1251" alt="Scherm­afbeelding 2024-03-18 om 13 01 19" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/31cff6cf-33c6-4b8c-b2f1-c8e85bd86fa3">
 
 ## Title 
