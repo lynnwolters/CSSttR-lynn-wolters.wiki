@@ -77,5 +77,34 @@ I thought it would be fun to implement this into my isometric city. So I made a 
 
 The idea is that the user has to make a road to find a way out by rotating the tiles.
 
+# Week 3
+
+## Rotating tiles trick
+
+By using the CSS input / label + :has trick I managed to make the tiles turn four times (each 90 degrees). I added a form to every tile with four inputs and labels, the inputs are 'invisible' but do work. When clicking on an input, the input underneath will 'appear' and the label will be triggered which is causing the tiles to turn.
+
+<img width="788" alt="Scherm­afbeelding 2024-03-21 om 15 40 08" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/df3d3162-773b-49d6-80ac-5cc079cf1f07">
+
+## Road
+
+For the road and future items on the tiles I added 25 divs on the top surface of every tile and put them in a grid. I selected the divs with :is to color the roads.
+
+<img width="819" alt="Scherm­afbeelding 2024-03-21 om 15 44 28" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/fdcaf302-a158-4831-84b9-ca3099b3e2e5">
+
+# Week 4
+
+## Buildings
+
+<img width="536" alt="Scherm­afbeelding 2024-03-21 om 15 45 18" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/45873340-8528-4835-a06a-39e5909ffbc8">
+
+<img width="589" alt="Scherm­afbeelding 2024-03-21 om 15 45 34" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/27f71184-ee88-440d-83a0-6f7f4913ee68">
+
+## Style
+
+<img width="1188" alt="Scherm­afbeelding 2024-03-16 om 14 41 14" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/f78954e1-eeea-40d5-9f1f-cf6ef6a7dd5f">
+<img width="1184" alt="Scherm­afbeelding 2024-03-16 om 14 41 51" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/3329455a-918c-432b-8a05-62bcd181004b">
+<img width="1005" alt="Scherm­afbeelding 2024-03-16 om 18 54 30" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/d56a9fbf-3b9b-491e-9cb6-38faa43517bb">
+<img width="1016" alt="Scherm­afbeelding 2024-03-16 om 15 09 33" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/3ccbeced-db3d-4bbc-bab3-5a0cbf0fb53a">
 
 
+## Title 
