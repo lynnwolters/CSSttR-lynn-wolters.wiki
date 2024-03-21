@@ -95,11 +95,15 @@ For the road and future items on the tiles I added 25 divs on the top surface of
 
 ## Buildings
 
+To build the buildings, I first had to make the grid fixed because the divs would make the grid bigger. Then I added sections and placed them on the grid (col, 1, row, 1) and defined it with a var() so that every building is customizable. I also did that with the height, width and depth. To change this for every building I only had the define the root property in the belonging CSS selector. Positioning the planes of the buildings was kind of the same as making the tiles.
+
 <img width="536" alt="Scherm­afbeelding 2024-03-21 om 15 45 18" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/45873340-8528-4835-a06a-39e5909ffbc8">
 
 <img width="589" alt="Scherm­afbeelding 2024-03-21 om 15 45 34" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/27f71184-ee88-440d-83a0-6f7f4913ee68">
 
 ## Style
+
+I had a bit of trouble choosing the style. My first idea was more of a 'realistic' style and also add a lot of buildings and details. I noticed it was very difficult to see the road so I tried to add opacity but the user experience would still be bad. So I started removing some buildings, only made 1x1 sizes of it and lowered them. I also wanted to have a theme that fits the game and to base colors, content, text etc.  on. 
 
 <img width="1188" alt="Scherm­afbeelding 2024-03-16 om 14 41 14" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/f78954e1-eeea-40d5-9f1f-cf6ef6a7dd5f">
 <img width="1184" alt="Scherm­afbeelding 2024-03-16 om 14 41 51" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/3329455a-918c-432b-8a05-62bcd181004b">
@@ -107,4 +111,3 @@ For the road and future items on the tiles I added 25 divs on the top surface of
 <img width="1016" alt="Scherm­afbeelding 2024-03-16 om 15 09 33" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/ec4a6100-8f7f-40f5-8074-6bd5f791c007">
 <img width="1251" alt="Scherm­afbeelding 2024-03-18 om 13 01 19" src="https://github.com/lynnwolters/CSSttR-lynn-wolters/assets/47858242/31cff6cf-33c6-4b8c-b2f1-c8e85bd86fa3">
 
-## Title 
